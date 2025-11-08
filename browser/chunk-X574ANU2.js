@@ -1,0 +1,1 @@
+import{da as n,db as o,eb as r,sb as i,zb as s}from"./chunk-VRYFBAK3.js";var m=(()=>{class e{static{this.\u0275fac=function(t){return new(t||e)}}static{this.\u0275cmp=n({type:e,selectors:[["app-orders"]],standalone:!0,features:[s],decls:2,vars:0,template:function(t,p){t&1&&(o(0,"p"),i(1,"orders works!"),r())}})}}return e})();export{m as OrdersComponent};

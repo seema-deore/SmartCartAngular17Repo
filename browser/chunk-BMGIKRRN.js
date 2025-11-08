@@ -1,0 +1,1 @@
+import{T as r,m as e}from"./chunk-VRYFBAK3.js";var s=(()=>{class t{constructor(){this.cartUpdatedSubject=new e(!1),this.cartUpdated$=this.cartUpdatedSubject.asObservable()}notifyCartUpdated(){this.cartUpdatedSubject.next(!0)}static{this.\u0275fac=function(a){return new(a||t)}}static{this.\u0275prov=r({token:t,factory:t.\u0275fac,providedIn:"root"})}}return t})();export{s as a};
